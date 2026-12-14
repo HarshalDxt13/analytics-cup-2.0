@@ -41,7 +41,7 @@ Defensive set-up at the start of an off-ball run is both measurable and conseque
 
 ## How to Run
  
-Requires Python 3.10+ and git. The notebook downloads the SkillCorner data into `data/`; no data is stored in this repository.
+Requires Python 3.10+ and git.
  
 ```bash
 git clone https://github.com/HarshalDxt13/analytics-cup-2.0.git
